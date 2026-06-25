@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>霓虹弹力球实验室</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 全屏 Canvas -->
+  <canvas id="canvas"></canvas>
+
+  <!-- 左上角实时数据面板 -->
+  <div id="stats-panel">
+    <div class="stat-item">
+      <span class="stat-label">小球数量</span>
+      <span class="stat-value" id="ball-count">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">FPS</span>
+      <span class="stat-value" id="fps-counter">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">碰撞次数</span>
+      <span class="stat-value" id="collision-count">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">鼠标坐标</span>
+      <span class="stat-value" id="mouse-coords">0, 0</span>
+    </div>
+  </div>
+
+  <!-- 右下角控制面板 -->
+  <div id="controls-panel">
+    <button id="btn-pause" class="neon-btn">⏸ 暂停</button>
+    <button id="btn-reset" class="neon-btn">🔄 重置</button>
+    <button id="btn-explode" class="neon-btn neon-red">💥 爆炸</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
